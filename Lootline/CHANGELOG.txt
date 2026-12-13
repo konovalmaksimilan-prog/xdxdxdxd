@@ -1,0 +1,323 @@
+[B]Changelog - Lootline 2[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Updated for CS2 1.42.0.0[/B] (build 14200, 19 November 2026): every signature checked (the viewmodel one fixed), the offsets backup updated.
+[*][B]Lootline Online[/B] - players on your server who also run Lootline see your Lootline gun skins, knife, gloves and agent, and you see theirs - on your screens only. Through Steam's own P2P (CS2's own networking), relayed by Valve: nobody sees your IP address, and there's no Lootline server. On by default: Settings -> Lootline Online ("See other Lootline players' skins"), with the players on your server and who runs Lootline.
+[*][B]Their skins when you watch them[/B] - spectating a Lootline player in first person (their inspect too) shows their skins.
+[*][B]Test it alone[/B] - Settings -> Lootline Online -> "Test: my skins on bots": your guns, knife, gloves and agent on the bots.
+[*]Agents made from your own models aren't sent (the others may not have the file); a T agent only shows on a T.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*][B]Skins that never showed up when CS2 is on a slow drive[/B] (a USB drive, an HDD): CS2 waits until every texture of a skin is fully loaded before it makes it (up to 30 s, at every spawn and in the lineups). Lootline now lets CS2 make it after 1.5 s with what's loaded - CS2 makes it sharp by itself once the rest is loaded. The log says when it happened ("waited 1.5 s for their textures to load").
+[/LIST]
+
+[B]Changelog - Lootline v1.5.7[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Updated for CS2 1.41.9.8[/B] (build 14198, the Cobblestone update): every signature checked (all found), the offsets backup updated.
+[*][B]Frost[/B] - World -> Sky and weather -> Frost: CS2's new frost (the Cobblestone update) on any map - under the open sky players slowly ice over, indoors it melts as they move. Pick who ices over (everyone, enemies - the campers freeze, your team, only you), hold it at a fixed amount, Melt indoors on / off, Ice hits (enemies you hit ice over), Health frost, Frozen kills, Pulse, and frozen characters in the main menu.
+[*][B]Ice on guns & hands[/B] - World -> Ice on guns & hands: one click per gun (any gun, a Lootline item or not), the knife and your hands. Also Inventory -> a gun -> Material -> Frost and World -> Hands -> Frost. Melts indoors too if you want.
+[*][B]Wet ground[/B] - CS2's own rain system on any map: wetness, rain and puddle ripples (direction and drying under More settings), wet players. Presets: Winter now adds frost and icy hands, the new Storm wet ground and wet players.
+[*][B]Leem Community Market[/B] - Market is now a full community market (in Leem's own look): your active sell listings, buy orders and market history on its front page; a search through every skin in every wear (StatTrak and Souvenir too), case, key, sticker and charm the price list has, with advanced options (type, quality, rarity, exterior, sort); the Name / Quantity / Starting at table with page numbers; market activity.
+[*][B]Item pages[/B] - click any card or search row: the picture and description (type line, exterior, the skin's own text, its collection), wear tabs with StatTrak / Souvenir prices, a price chart of Leem's own market (Week / Month / Year / Lifetime), sell and buy order books, recent activity, and up to 200 listings per wear (10 a page) - float bar, pattern, seller, stickers and charms on some of them (bought with them), price and price without fee, Buy Now or Add to cart.
+[*][B]Buy orders[/B] - name your price on an item page: the money is held, a seller fills it (sooner the closer to the market price, never under 70% of it); cancel any time for the rest back.
+[*][B]Selling like a community market[/B] - the Sell window: You receive / Buyer pays (the buyer pays 15% on top: Leem 5% + Lootline 10%).
+[*][B]Leem: passes[/B] - an order Leem can't sell (passes, Prime) now says so where the agree box was.
+[*][B]Prices updated[/B] (19 November 2026): 31,638 prices, Doppler phases included.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.6[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]StatTrak and name tag glow, like the neon charms[/B] - the StatTrak counter's body lights up in its colour, first and third person, its digits stay; the name tag glows all over (its letters don't show while it glows - they're printed into its only material). The halo is gone.
+[*][B]Broken player models can't crash CS2 any more[/B] - World -> Player model checks every model file before it's loaded. Outdated ones (made for CS2's old animation system), incomplete, damaged, and arms / props are red in the list and never loaded - not in the 3D view, the inspect or a match. The 3D view says what's wrong instead ("Outdated model", "Corrupted model"...), with "Load it anyway" if you want to risk it. Orange = only its first-person arms or a material is missing: it still loads.
+[*][B]Models from your Steam Workshop downloads[/B] - World -> Player model lists the player models inside every CS2 Workshop item you're subscribed to (model packs, maps with their own characters), checked the same way. "Copy it into the game" puts that one model and only the files it needs into the game folder. Nothing is downloaded: Lootline reads Steam's own Workshop folder.
+[*][B]Custom gun and knife models[/B] - World -> Gun & knife models: a model of yours (csgo\weapons\models, or one from a Workshop download) becomes its own gun / knife in your inventory, named after the model - your other skins stay as they are. Equip it and it's drawn in that model in a match, first and third person. It picks the gun / knife the model was made for (you can change it), and models that can crash CS2 aren't used unless you say so.
+[*][B]Neon on the blade only[/B] - Inventory -> a knife -> Material -> Neon -> "Only the blade": the bright steel glows, the darker handle keeps its look.
+[*][B]Hands[/B] - World -> Hands: your first-person gloves and sleeves, each in a colour or neon (rainbow too).
+[*][B]3D preview[/B] - "Spin it" turns the preview by itself; a custom model agent's picture can sit on a colour of yours instead of see-through.
+[*][B]Fixed[/B]: the model check called big models (more than 64 parts) damaged, and arms models with their own animations player bodies.
+[*][B]Custom model agents in CS2's own windows[/B] - the New Item window, inspect, your loadout and the main menu character show the model itself (not the agent it comes as) - for models that can't crash CS2, or that you approved.
+[*][B]"Model is OK"[/B] - mark a red or orange model as approved: it turns purple, says "approved" and is used like a fine one (kept in your settings). "Take the approval back" undoes it.
+[*][B]3D preview on / off[/B] - a switch in World -> Player model and the Inventory.
+[*][B]Fixed[/B]: since the CS2 update of 12 November (1.41.9.7) no neon look found its meshes (StatTrak glow, neon charms, Material, blade, hands): where CS2 keeps a model's owner moved. Lootline now finds it by itself (and logs where).
+[*][B]Stickers that vanish[/B]: the gun in your hands is checked once a second - stickers gone from its data go back on (with a line in the log).
+[*][B]Patch window camera[/B]: putting a patch on an agent, CS2 turned the agent one step too far, so the camera looked at the wrong side instead of the patch spot. Now it's turned back one step (Settings -> CS2's windows -> Patch window: fix the camera).
+[*][B]Cleaner menu[/B] - the World tab has a side menu (Sky and weather, Hits and kills, Tracers and smoke, Celebrations, Player model, Gun and knife models, Hands) and shows one page at a time - less clutter and no more lag (it drew all 13 panels, the model lists and the 3D preview every frame).
+[*]The Advanced tab is gone: its settings are under "More settings" in the panels they tune (weather, hits and kills), the name changer's random order is in Misc -> Name, the chameleon speed next to the chameleon switch.
+[*]Charm glow is only on each gun now (Inventory -> a gun -> Charm), with the same Colour / Glow / Rainbow rows as the StatTrak counter and name tag. The World tab's Glowing charms panel is gone.
+[*]Duplicates removed: the menu's stretched-resolution setting moved next to Misc -> View -> Aspect ratio; Refresh gloves moved to World -> Hands; World's "Themes" is now "Presets" (the Themes tab is the menu's look).
+[*][B]New loading screen[/B] - in the middle of the screen: the Lootline mark, a thin gold line and the step it's on ("Reading every item...") instead of the small "Lootline is loading..." in the corner. The line moves at an even pace, the steps fade into each other, and at the end it says CS2 may freeze for a moment and hasn't crashed. When it's ready: "Press Home to open" (your menu key) until you open the menu.
+[*][B]Shorter freeze at the end of loading[/B] - Lootline's ~50 hooks went in one at a time, and each one stopped all of CS2's threads: seconds of freezing. Now they all go in at once: one short pause.
+[*][B]Cases tab[/B] - the containers in one wide grid with their prices, the kinds and the search in one bar on top; the case you click opens in a drawer on the right: big picture, price (with its key), how many, one big Add to Inventory button, the next drop and the contents.
+[*][B]Fixed[/B] World -> Hands: Neon on gloves with a skin only worked while the sleeves were Neon too (and Own gloves glowed white then); the gloves and sleeves are now told apart by their model, not their material. Coloured or neon gloves no longer colour the bare hand inside them: neon carries its colour in its own material, and a coloured glove's skin gets a copy of its material that keeps its own colour.
+[*][B]Lootline Wallet[/B] - a balance (starts at $50, Lootline's money only - nothing real): cases, keys and Leem's store cost money from it, selling pays into it. Daily bonus: $5, a dollar more each day in a row (up to $15). Turn it off in Leem -> Wallet for everything free, as before. Saved in .lootline\wallet.json.
+[*][B]Leem Market[/B] - Buy: other players' listings (bots), some under the market price, some over. Sell: your Lootline items right away (market price less 15%), or listed at your own price - a buyer comes sooner the closer it is to the market price, and a bot may offer less (accept or decline). My listings: what's up, what sold and to whom.
+[*][B]Fixed[/B]: prices nobody would pay - CSFloat's list has a few listings at $99,999 (43 of 32,198, a StatTrak Falchion Ultraviolet BS at $88,536 among them). A skin version priced over 25x every other version of the same skin now gets its other wears' middle price (the log names them), so the upgrader and Leem's Market can't pay a fortune for it.
+[*][B]Leem Store[/B] - Leem opened from the menu: the Store tab is now Lootline's own store - every case and its key at the price list's prices, into the cart, paid from the wallet (before, it did nothing without a CS2 purchase).
+[*][B]Leem Games[/B] - Crash (cash out before it crashes, auto cash-out), Coinflip (T or CT, 1.95x) and Mines (5 x 5, 1-24 mines). They play with the wallet; results are decided by Lootline, not the page.
+[*][B]Survives CS2 updates better[/B] - a signature a CS2 update broke is looked for again by itself: with its operands let go (struct offsets, call targets), then with other registers (the compiler often picks other ones) - taken only when exactly one place in the game fits, else that feature stays off as before. Tested on real broken signatures from earlier updates: found the right function each time it could, never a wrong one. Settings -> Check signatures shows those in yellow; the log says where. The neon looks also check CS2's draw records before touching them and stay off if they moved.
+[*][B]Auto strafe[/B] - Misc -> Bunnyhop: in the air, A / D follow the way you turn the mouse, so turning left and right builds speed. Holding A or D yourself always wins.
+[*][B]Updated for CS2 1.41.9.7[/B] (build 14197): every signature checked, the offsets backup updated.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.5[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Leem - Buy with Lootline for the whole store[/B] (Settings -> Prices). Anything you buy in CS2's store - keys, capsules, music kits, name tags, tools - and any case on the store's Market tab opens Leem: Lootline's own checkout page, in the Steam overlay. Purchase and the items are in your inventory. It's Lootline's own page on 127.0.0.1 - nothing goes to Steam, there are no card or password fields. Passes and Prime are refused (only Valve can unlock those).
+[*][B]Leem Explore[/B] - random skins, knives, gloves, cases, stickers and charms with real prices and pictures, in 6 categories, more as you scroll (up to 240). Pick things into the cart from any category, then Buy now -> the checkout. Also in Settings -> Prices -> "Open Leem - Explore more".
+[*][B]Open to Rent[/B] - renting a case now works: every gun of the case (no knives or gloves) for 7 days, not StatTrak, shown in CS2's own rental inspect. They leave your inventory when the rental runs out.
+[*][B]Custom player models as agents[/B] - World -> Player model -> "In your inventory": a 3D preview of the model, then Add to inventory as a T or CT agent named after the model, with a picture of it in CS2's inventory. Equip it like any agent and you wear the model in a match.
+[*][B]Themes[/B] - a new Themes tab: Lootline, Aurora, Windows XP, CS 1.6 / old Steam and Frosted glass (real blur behind the menu), picked from live previews. Every theme keeps its own layout, colours, background and motion settings.
+[*][B]World tab[/B] - weather (11 kinds), 22 skies and fog, sky and world colours, one-click themes, bullet tracers (from your gun) and damage numbers, round-win / loss / MVP celebrations, ragdoll physics, hit and kill sounds (your own .wav too), 19 kill effects, kill flash, black flashbang, smoke colours, glowing charms, your own player model.
+[*][B]Looks per gun[/B] - Custom colour gets Tri, the Holo / Oil slick / Marble / Fire & ice looks, Chameleon and a colour library; Material (Neon, Gold, Chrome, Colour) with a flash on kills; Charm colour & glow; StatTrak counter and name tag colour & glow.
+[*][B]Profile tab[/B] - your own Premier rating, Competitive and Wingman ranks, level and XP, commendations, week streak and medals, on your card and scoreboard line.
+[*][B]Misc[/B] - jumpbug, camera FOV that survives the AUG / SG 553 zoom, viewmodel changer, stretched picture (aspect ratio), name changer (scroll, typewriter, cycle).
+[*][B]Advanced tab[/B] - fine-tuning for the weather, kill effects, sounds and more.
+[*][B]Add items[/B] - from an inspect link, and a best patterns list.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]Updated for CS2 1.41.9.5 / 1.41.9.6 (builds 14195 / 14196).
+[*]A name tag didn't show in CS2's inventory and inspect title (it showed the skin's name).
+[*]The name tag's colour and glow didn't reach the gun in your hands (and every check added an empty entry to the gun's data).
+[*]A gun on the ground (the AK) or in a match could keep no skin for good: two identical skins waited for each other forever. They're made on their own now.
+[*]Bullet tracers and damage numbers didn't show (the game sends those numbers as numbers, not text).
+[*]The StatTrak digits only sometimes took their colour.
+[*]Unloading Lootline left one store hook behind.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Custom model agents: CS2's inspect and main menu show the agent the item comes as; only the picture is the model's.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.4[/B]
+
+[B]Fixed[/B]
+[LIST]
+[*]Pressing Esc or Close while a case opens now shows the item reveal, like CS2 does, and the item keeps its "New" label in your inventory.
+[*]Items from cases show their trade restriction when you inspect them ("Tradable After ..."), 7 days like a real drop.
+[*]Uplink Terminals: the skins you've been offered are marked on the laptop's collection dots (bottom right).
+[*]Hosting a map or playing offline with bots (a server in your own game): old skins made for the CS:GO model (Glock-18 Water Elemental, Desert Eagle Conspiracy...) showed scrambled or no paint - the gun now gets the model its skin needs. Your Lootline gloves didn't show there - fixed. A skin there that got stuck waiting is made on its own now.
+[*]If another program (another skin changer or cheat) has hooked CS2's skin code, lootline_log.txt now says so instead of a plain "signature" error. Two skin changers at once fight over your skins - run Lootline alone.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.3[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Custom skin colours[/B] - Inventory tab -> click a gun, knife or gloves -> "Custom colour" (right under its name): turn on "Recolour this skin", pick Solid, Tint, Dual or Gradient and your colours. They show in a match, in CS2's own inventory and inspect, and in the 3D preview. Only you see them.
+[*][B]Doppler phase prices[/B] - every Doppler and Gamma Doppler phase has its own price now (Ruby, Sapphire, Black Pearl, Emerald, Phase 1-4), from CSFloat's lowest listings. Before, every phase got the price of the cheapest one: a Butterfly Knife Doppler Sapphire showed about $1,900 instead of about $5,700.
+[*][B]Shuffle every round[/B] - Settings -> In a match. CS2's loadout shuffle picks once per match, and so does Lootline now; turn this on for a new pick every round.
+[*][B]Your real StatTrak count in CS2[/B] - a StatTrak item that counts your real kills shows that count in CS2's inventory, inspect and loadout too (it showed 0), and in the Inventory tab and the 3D preview.
+[/LIST]
+
+[B]Changed[/B]
+[LIST]
+[*]The item panel in the Inventory tab scrolls, with Custom colour right under the item's name and the rest below.
+[*]Many items added at once arrive all NEW or none, so CS2's "new items" count matches what you added.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]Updated for the 2026-10-28 CS2 update (1.41.9.3): new offsets, and the knife inspect fix and your Lootline items in the start / end lineups work again (that part of the game had moved).
+[*]A skin could stay plain or go missing for a whole session (the T knife, the Glock...), even after "Reapply skins": CS2 kept waiting for an identical skin that never finished. Lootline makes it on its own after a second now. Other players' real skins that sometimes showed plain (spectating, at spawn) are fixed the same way.
+[*]A gun you dropped (or had when you died) lost your skin - the Glock went back to the default one.
+[*]On a server running in your own game (a map you host, offline with bots) your guns had no Lootline skin (knives were fine).
+[*]Souvenir guns weren't named "Souvenir ..." in a match.
+[*]Rare knife draw animations (the Nomad's, for example) were cut short after a knife change.
+[*]One wrong value in items.json made Lootline start with an empty inventory, and the next save wiped the file. Now a bad item is skipped, and an unreadable file is first kept as items.unreadable-<time>.json. stattrak.json is saved safely too (a crash while saving can't cut it anymore).
+[*]Shortened Russian labels showed a broken character.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.2[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Real Souvenirs[/B] - a souvenir package drops Souvenir skins with the event's gold stickers on them, like the real ones: the tournament's logo, the two teams and a player.
+[*][B]Lootline prices in CS2[/B] - a Lootline item's price under its name when you inspect it in CS2, and what all your Lootline items are worth at the top of CS2's inventory. Each has its own switch in Settings -> Prices.
+[*][B]Your skins in replays[/B] - your Lootline skins, knife and gloves show when you watch a replay (GOTV demo) of your match. The agent stays the recorded one (changing a model in a replay can crash CS2). A replay never adds StatTrak kills.
+[*][B]Reapply times[/B] - Settings -> In a match -> "Reapply skins when you spawn": your own list of times after spawning (0 - 60 s, up to 8). Add, change or delete them.
+[*][B]Card sizes[/B] - Cases, Add items, Inventory and Upgrader each have their own "Pictures" and "Text size" sliders on top (60 - 200 %), with a reset button.
+[*][B]Sort by Popular[/B] - Add items: A-Z / Rarity / Popular. Popular = the most wanted first, the famous ones that cost the most on the market (Titan Holo, Crown Foil, Dragon Lore...).
+[*][B]Storage units in the Inventory tab[/B] - a "Storage units" filter (the units and what's in them), an "IN UNIT" tag on stored items, a unit lists what's inside, and a stored item shows which unit it's in.
+[*][B]Named Storage Units from Add items[/B] - give the unit its name before you add it and it's ready to use right away.
+[*][B]Name tags in the lineups[/B] - your named gun carries its name tag in the start / end of match lineups too.
+[*][B]After a CS2 update[/B] - if part of the game isn't found when Lootline loads, a CS2 popup tells you which features may not work (Settings -> Game update -> Check signatures has the details).
+[*][B]Buy keys with Lootline[/B] [COLOR="Orange"][B](work in progress, off by default)[/B][/COLOR] - Settings -> Prices. A case without a key: CS2's own Buy in the case window gives you Lootline keys - free, nothing goes to Steam - and Unlock comes up like after a real purchase. "Spent on keys" counts what they would have cost ($2.49 a key) in your currency (Settings and the Cases tab). [COLOR="Orange"]If Steam's own payment window ever opens, close it and don't confirm anything: Lootline didn't catch that purchase.[/COLOR]
+[/LIST]
+
+[B]Changed[/B]
+[LIST]
+[*]The Armory is a category tab in Cases now, right before "Other" (the "Cases | Armory" switch is gone).
+[*]Bigger gun pictures in Add items.
+[*]Sticker, charm and patch placement: when a CS2 update breaks its signature, Lootline finds it by itself.
+[*]After every spawn lootline_log.txt gets a "spawn check" line - what each of your weapons' skins is doing. Send it with a bug report about a skin that disappeared.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]Updated for the 2026-10-22 CS2 update (1.41.9.2): new offsets, and your Lootline gloves in the lineups (that part of the game had moved).
+[*]FPS drops when opening cases and changing your inventory: the Armory's check went through CS2's whole menu every second (in a match too) - now only while the Store is open. The item list is saved in the background, and the loadout shuffle only re-equips when its pick changes something.
+[*]Watching a replay could crash CS2 after "Reapply skins" or a knife change.
+[*]Souvenir packages gave StatTrak and non-Souvenir skins.
+[*]The mouse cursor stayed on screen after spawning (Home twice to get rid of it).
+[*]The side pick screen (when you join a server) showed every player on your side as your Lootline agent - now only you, one model; everyone else keeps theirs.
+[*]A skin could disappear (the default knife / Glock came back) when the game put the real item back on the weapon - Lootline puts yours back on now.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.5.1[/B]
+
+[B]Fixed[/B]
+[LIST]
+[*]Updated for the 2026-10-14 CS2 update. After it, storage units did nothing (CS2's storage window never heard that an item went in or came out), Uplink Terminal offers didn't show up on the laptop, and opening a case fell back to a slower way of showing the result. Lootline now reads that part of the game by itself, so an update that only moves the code around won't break it again.
+[/LIST]
+
+[B]Changed[/B]
+[LIST]
+[*][B]The Armory has its own tab[/B] - Cases -> Armory (the switch on top of the Cases tab): Armory on / off, your stars, +5 / +40, and this season's rewards with what each one costs (gold when you have enough stars). It's no longer in Settings.
+[*][B]Name tags in the Inventory tab[/B] - a named item shows its name on the card ("blazer", with the gun under it), like CS2's inventory, and the search finds items by their name tag.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.5[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]The Armory with Lootline stars[/B] - CS2's own Armory (Store -> Armory) shows your Lootline stars. Redeem a collection, a case, stickers or charms there and you get it with the real odds, in CS2's own reward window. Settings -> Armory: on / off, your stars, +5 / +40. Only on this PC - nothing is sent to Valve.
+[*][B]Storage Units[/B] - Add items -> Tools. Name it in CS2 (right-click -> Name), then put Lootline items in and take them out like a real one, with CS2's own storage unit windows, its item count and date.
+[*][B]StatTrak Swap Tool[/B] - swaps the StatTrak counts of two Lootline guns in CS2's own swap window.
+[*][B]Charm Detachments[/B] - a Charm Detachment Pack gives you 3. Taking a charm off a Lootline gun uses one, like in CS2.
+[*][B]Loadout shuffle[/B] - CS2's shuffle works with Lootline items: mark them in a shuffled slot and every spawn picks one of them (your real ones too).
+[*][B]Loadouts[/B] - Inventory -> Loadouts: save what you have equipped under a name, put a saved one on in one click, or delete it.
+[*][B]Custom odds[/B] - Cases -> Random -> Custom odds: your own chance for each grade of each case (drag the slider or type the %). Off = the real odds.
+[*][B]Random float and pattern[/B] - Add items and Cases -> Choose: "Random float" (a float of the picked wear that the finish really has - a Doppler only goes 0 - 0.08) and "Random seed". Every copy gets its own.
+[*][B]Menu colour[/B] - Settings -> Menu: pick the menu's colour (the selected tab, buttons, switches, sliders) or turn on RGB so the colours go round. "Back to gold" puts it back.
+[*][B]Tools in Add items[/B] - Storage Unit, Name Tag, StatTrak Swap Tool, Charm Detachment Pack.
+[/LIST]
+
+[B]Changed[/B]
+[LIST]
+[*]Trade-up floats work like CS2's: each input's float counts by where it sits in its finish's float range, and the result lands in the same place in its own finish's range.
+[*]A skin from a case always gets a float inside its finish's real range.
+[*]The 3D preview has the rarity colour behind the item.
+[*]Graffiti: the can shakes first, then the spray sound, and the graffiti paints in.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]Souvenir Covert (red) skins couldn't go into a trade-up contract.
+[*]Trade-ups of blue and lower skins said "nothing of the next quality" when the skin's collection has no case (the Dust Collection's Glock-18 Brass, the Baggage and Achroma collections...).
+[*]The game got slower after opening 100-150+ cases: the item list was saved after every single opening. It's saved at most every 1.5 seconds now.
+[*]A deleted item flashed by when you scrolled your inventory: item ids are never used twice now.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.4[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Lineups[/B] - your Lootline agent, gloves, knife and gun skins (stickers and charm too) in the start-of-match and end-of-match lineups, and on the side pick screen when you join a server. Only on your screen.
+[*][B]New items like real ones[/B] - an item you add arrives as NEW: the Inventory tab shows the count, and opening it shows CS2's own "new item" window with the item in its rarity colour. Clicking through clears the count - it never gets stuck (Lootline answers it itself, nothing is sent to Valve).
+[*][B]Major highlight charms[/B] - every one is in: Austin 2025 (492 clips), Budapest 2025 (373) and Cologne 2026. Inspect one in CS2 and its highlight video plays. Add items shows one card per Major and the clips in a list on the right, with a search for the clip, the player ("flamez"), the team or the map, and each clip's match ("VIT vs MOUZ - Mirage"). Every clip has its own market price.
+[*][B]Scoreboard pin[/B] - equip a Lootline pin, coin or medal and it's next to your name on the scoreboard (Settings -> In a match, on / off). Only you see it.
+[*][B]Name tags on the gun[/B] - a named Lootline weapon carries CS2's name tag on the gun, in first person too.
+[*][B]Kill feed[/B] - your knife kills show your Lootline knife.
+[*][B]Graffiti charges[/B] - an unsealed Lootline graffiti has 50 charges like CS2's ("Charges Remaining" in the inventory, "Charges" in Lootline's): every spray uses one, the last one uses it up. A spray makes CS2's spray sound now.
+[*][B]New look[/B] - the rarity backdrop behind items is now like CS2's loadout card: the rarity colour strong on the left, fading into dark, with a fine mesh.
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]A weapon you picked up from someone else showed your Lootline skin (and hid its own).
+[*]Graffiti only you see didn't show on official servers (it faded out at once when the map had been running for more than 6 minutes).
+[*]A real item's own stickers and charm showed through your Lootline skin.
+[*]The hotkeys (reapply skins, bunnyhop, FOV) went off while you typed in the chat or the console - an "n" in a chat message reapplied your skins. They're ignored while you type now, and bunnyhop doesn't jump on the space bar you type.
+[*]A Lootline gun equipped in a slot where your Steam loadout has a different gun (MP7 / MP5-SD, M4A4 / M4A1-S...) - the buy menu sold the wrong one.
+[*]Updated for CS2 build 14190: after that update every gun showed "Finishes: 0" and knives / gloves were missing in Add items (the game moved its list of finishes - Lootline now finds it by itself).
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]Left-handed (cl_righthand 0): stickers put on with Lootline can show mirrored on your first-person gun.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
+
+[B]Changelog - Lootline v1.3[/B]
+
+[B]New[/B]
+[LIST]
+[*][B]Graffiti only you see[/B] - equip a Lootline graffiti and spray it with CS2's own spray wheel: it goes on the wall as a real graffiti decal (behind your hands and gun, lit like the wall, the game's own size), on your screen only. Nothing is sent to the server. One every 45 seconds like in CS2 - the wheel shows the cooldown.
+[*][B]Sticker Slab[/B] - seal a sticker in a slab, crack it open again, hang the slab on a gun.
+[*][B]Agent voice lines[/B] - your Lootline agent talks with its own voice, radio commands too.
+[*][B]Currency[/B] - Settings -> Prices: show every price in dollars, euros, rubles, pounds, hryvnia, zloty, tenge, lira, real, yuan or shekel. The terminal laptop's "Accept Offer" shows it too. The rates are built in (Lootline never goes online).
+[*][B]Inventory tab[/B] - click an item: a side panel with its 3D preview, stickers and charm, wear, pattern and its price (exactly that item: wear, StatTrak, Souvenir). Cards show their stickers and charm as small icons.
+[*][B]One search for everything[/B] in Add items - skins, knives, gloves, agents, stickers, charms... ("ak redline" finds AK-47 | Redline), with a chip per category.
+[*][B]Upgrader, reworked[/B] - your item, the wheel and the target big on top, your items and the targets below. Put up to 6 items in at once (their prices add up) and type the float the target comes with.
+[*][B]Float typed everywhere[/B] - Cases -> Choose and Add items: type any float, or click FN / MW / FT / WW / BS.
+[*][B]Medals and coins by grade[/B] - one card per medal / coin, its grades (bronze, silver, gold, diamond...) as pictures on the right.
+[*][B]Graffiti colours[/B] - the white graffiti come in all 19 colours.
+[*][B]Hotkeys[/B] for bunnyhop, FOV and "reapply skins", set right in their rows.
+[*][B]Reapply skins when you spawn[/B] - everything (gloves too) is put on again a moment after you spawn.
+[*][B]Locked loadout[/B] - in a match where CS2 locks the loadout, its loadout screen shows the Lootline items you forced in.
+[*][B]X-Ray / loot box countries[/B] - Lootline cases open there like anywhere else; the X-Ray P250 Package is in the case list.
+[*][B]Update prices[/B] - Settings -> Prices: one click opens CSFloat's price list in your browser, you save it, Lootline takes it. Built-in prices are from 2026-10-07.
+[/LIST]
+
+[B]Changed[/B]
+[LIST]
+[*]Lootline starts in the background: no freeze when it loads. Pictures in the menu load a few at a time, so opening a tab doesn't freeze the game either.
+[*]A cleaner menu: bigger pictures that grow when there are few items, a rarity glow under the item, a centred "Remove Everything?" question.
+[*]Prices: agents, charms (highlight charms too), Sticker Slabs, cases and keys now have their real market price. Stickers Valve never released (old Majors' gold / foil, the Katowice 2014 foils) are priced from the same sticker's real finishes instead of a cheap guess.
+[*]The default T / CT agents are gone from the agent list; pictures CS2 doesn't ship are built in (the Redacted map coin, the Budapest 2025 charm).
+[/LIST]
+
+[B]Fixed[/B]
+[LIST]
+[*]A charm jumped off the gun and back on when you bought, dropped or threw something (a grenade too).
+[*]The knife inspect animation after a knife change.
+[*]Placeholder items named "item 6046" and the like in the pins & coins list.
+[/LIST]
+
+[B]Known issues[/B]
+[LIST]
+[*]A weapon you pick up from someone else shows your Lootline skin for that weapon.
+[*]Pets (the chicken) may not work yet.
+[/LIST]
